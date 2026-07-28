@@ -17,7 +17,7 @@ Both workstreams follow the project's standing rule: whatever they change flows 
 
 ## Workstream 1 — Incentive analysis
 
-Scope: every mechanism whose correctness depends on actor behaviour rather than cryptography. [Risks](/risks) names the open ones: publisher economics under the serial accumulator ([spec §3.4](/specification#34-the-publisher), [§3.8](/specification#38-fees-and-economics)), griefing via conflicting `SpendRecord`s, and the `BatchBundle` retention free-rider structure ([spec §4.6](/specification#46-data-availability--replication-factor-k), [§4.8](/specification#48-durability--the-store-everything-invariant)).
+Scope: every mechanism whose correctness depends on actor behaviour rather than cryptography. [Risks](/risks) names the open ones: publisher fee-market economics ([spec §3.4](/specification#34-the-publisher), [§3.8](/specification#38-fees-and-economics)), griefing via conflicting `SpendRecord`s, and the `CoinProof` replication and retention regime ([spec §4.6](/specification#46-data-availability--replication-factor-k), [§4.8](/specification#48-durability--the-store-everything-invariant)).
 
 Method — for each mechanism:
 
